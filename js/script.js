@@ -1,4 +1,4 @@
-function cartel(bienvenida) { alert("Autor: Maximo Judak maxijudak@gmail.com");  }
+function cartel(info) { alert("Autor: Maximo Judak maxijudak@gmail.com");  }
 
     const CLAVE_DALTONICO = "modoDaltonico";
 

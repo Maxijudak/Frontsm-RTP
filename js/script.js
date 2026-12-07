@@ -3,18 +3,18 @@ function cartel(info) { alert("Autor: Maximo Judak maxijudak@gmail.com");  }
     const CLAVE_DALTONICO = "modoDaltonico";
 
 const PALETA_DALTONICA = {
-    "--profundo":      "#0B2545",  /* texto principal oscuro */
-    "--cafe-oscuro":   "#0B3A6B",
-    "--cafe":          "#0F4C81",
-    "--cafe-medio":    "#1F5F99",
-    "--cafe-texto":    "#1B3A57",
-    "--arena":         "#9FCBEA",  /* header y franja de cards */
-    "--tostado":       "#8FC0E6",  /* footer */
-    "--lateral":       "#D6E9F8",  /* aside */
-    "--fondo":         "#EAF2F9",  /* fondo de la página */
-    "--crema":         "#FFF6E0",
-    "--papel":         "#FFFFFF",
-    "--yema":          "#F0A202"   /* acento naranja: contrasta fuerte con el azul */
+   "--profundo":      "#F4F8FF", 
+    "--cafe-oscuro":   "#EAF2FF",  
+    "--cafe":          "#DCE9FF",  
+    "--cafe-medio":    "#C9DCF7",  
+    "--cafe-texto":    "#D3E1F5",  
+    "--fondo":         "#0B1220",  
+    "--papel":         "#15233D",  
+    "--lateral":       "#1C2E52",  
+    "--arena":         "#24396A", 
+    "--tostado":       "#1A2A4D",  
+    "--crema":         "#0F1B33",  
+    "--yema":          "#00054f" 
 };
 
 function aplicarModoDaltonico(activo) {
@@ -24,7 +24,7 @@ function aplicarModoDaltonico(activo) {
         if (activo) {
             raiz.style.setProperty(variable, PALETA_DALTONICA[variable]);
         } else {
-            raiz.style.removeProperty(variable);   /* vuelve a los colores originales */
+            raiz.style.removeProperty(variable);   
         }
     });
 
@@ -50,7 +50,7 @@ function crearBotonDaltonico() {
     boton.setAttribute("aria-pressed", "false");
     boton.textContent = "🎨 Modo daltónico";
 
-    /* botón flotante abajo a la derecha, usa las mismas variables de la paleta */
+ 
     boton.style.cssText =
         "position:fixed; right:16px; bottom:16px; z-index:1000;" +
         "min-height:44px; padding:9px 20px; font:inherit; font-weight:bold;" +
